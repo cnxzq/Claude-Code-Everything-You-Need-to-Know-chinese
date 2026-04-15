@@ -12,6 +12,7 @@
 *.swo
 *.tmp
 *.log
+.obsidian
 
 # Logs folder
 logs/
